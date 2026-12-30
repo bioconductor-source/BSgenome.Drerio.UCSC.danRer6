@@ -1,0 +1,8 @@
+{
+  "filename": "BSgenome.Drerio.UCSC.danRer6_1.4.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "BSgenome.Drerio.UCSC.danRer6",
+  "source_ver": "src/contrib/BSgenome.Drerio.UCSC.danRer6_1.4.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/BSgenome.Drerio.UCSC.danRer6_1.4.0.tar.gz",
+  "version": "1.4.0"
+}
